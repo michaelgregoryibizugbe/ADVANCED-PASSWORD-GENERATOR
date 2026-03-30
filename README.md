@@ -14,7 +14,7 @@ A fast, secure, and customizable command-line password generator written in mode
 ## Build
 
 ```bash
-git clone https://github.com/yourusername/password-generator.git
+git clone https://github.com/michaelgregoryibizugbe/ADVANCED-PASSWORD-GENERATOR.git
 cd password-generator
 mkdir build && cd build
 cmake ..
